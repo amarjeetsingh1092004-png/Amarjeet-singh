@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,900&family=Inter:wght@300;400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-accent: #A5C05B;
+  --color-brand-bg: #0F110E;
+  --color-brand-text: #E4E6E1;
+  --color-brand-subtle: rgba(228, 230, 225, 0.1);
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-brand-bg text-brand-text antialiased;
+  }
+}
+
+@layer utilities {
+  .vertical-text {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+  }
+  .dot-grid {
+    background-image: radial-gradient(rgba(228, 230, 225, 0.1) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
+
